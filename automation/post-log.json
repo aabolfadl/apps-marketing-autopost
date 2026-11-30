@@ -820,5 +820,20 @@
       "post_id": "1361405257059028_122116479351514319",
       "permalink": "https://www.facebook.com/122105628045514319/posts/122116479351514319"
     }
+  },
+  {
+    "app": "Cents",
+    "post": "18-P10-30-day-challenge",
+    "posted_at": "2026-11-30T20:01:13+02:00",
+    "slot": "2026-11-30T20:00:00+02:00",
+    "instagram": {
+      "media_id": "18105657710558197",
+      "permalink": "https://www.instagram.com/p/DgX__hNiefU/",
+      "size_check": "ok, 4:5 at 1080x1350"
+    },
+    "facebook": {
+      "post_id": "1309086938964604_122118529155515385",
+      "permalink": "https://www.facebook.com/122106232635515385/posts/122118529155515385"
+    }
   }
 ]
