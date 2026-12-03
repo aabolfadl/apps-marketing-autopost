@@ -865,5 +865,20 @@
       "post_id": "1361405257059028_122117177751514319",
       "permalink": "https://www.facebook.com/122105628045514319/posts/122117177751514319"
     }
+  },
+  {
+    "app": "Cents",
+    "post": "19-I09-saving-goals",
+    "posted_at": "2026-12-03T20:01:02+02:00",
+    "slot": "2026-12-03T20:00:00+02:00",
+    "instagram": {
+      "media_id": "17984547003135953",
+      "permalink": "https://www.instagram.com/p/DgfuXeVlOPU/",
+      "size_check": "ok, 4:5 at 1080x1350"
+    },
+    "facebook": {
+      "post_id": "1309086938964604_122119227177515385",
+      "permalink": "https://www.facebook.com/122106232635515385/posts/122119227177515385"
+    }
   }
 ]

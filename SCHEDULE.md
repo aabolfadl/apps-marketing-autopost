@@ -1,6 +1,6 @@
 # Posting schedule
 
-Projected on Wednesday 02 December 2026, Cairo time. Updated automatically after every post.
+Projected on Thursday 03 December 2026, Cairo time. Updated automatically after every post.
 
 Each app posts on one day, rests 2, then posts again. If a posting day is missed, that app's remaining posts move to its next posting day.
 
@@ -8,12 +8,11 @@ Each app posts on one day, rests 2, then posts again. If a posting day is missed
 | --- | --- | --- | --- | --- | --- |
 | Lckdin | @lckdinapp | 20:00 | 9 | Tue 01 Dec 2026 | Mon 28 Dec 2026 |
 | Pico | @pico.puzzles | 21:30 | 10 | Wed 02 Dec 2026 | Fri 01 Jan 2027 |
-| Cents | @cents.finance | 20:00 | 8 | Mon 30 Nov 2026 | Thu 24 Dec 2026 |
+| Cents | @cents.finance | 20:00 | 7 | Thu 03 Dec 2026 | Thu 24 Dec 2026 |
 | Trivial | @trivial.app | 21:30 | 0 | Fri 27 Nov 2026 | done |
 
 | Date | Day | Time (Cairo) | App | Post |
 | --- | --- | --- | --- | --- |
-| 2026-12-03 | Thu | 20:00 | Cents | 19-I09-saving-goals |
 | 2026-12-04 | Fri | 20:00 | Lckdin | 16-P07-airplane-mode |
 | 2026-12-05 | Sat | 21:30 | Pico | 17-I09-sudoku-levels |
 | 2026-12-06 | Sun | 20:00 | Cents | 20-P11-nothing-to-cancel |
