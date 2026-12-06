@@ -910,5 +910,20 @@
       "post_id": "1361405257059028_122117823225514319",
       "permalink": "https://www.facebook.com/122105628045514319/posts/122117823225514319"
     }
+  },
+  {
+    "app": "Cents",
+    "post": "20-P11-nothing-to-cancel",
+    "posted_at": "2026-12-06T20:00:54+02:00",
+    "slot": "2026-12-06T20:00:00+02:00",
+    "instagram": {
+      "media_id": "18134113402691675",
+      "permalink": "https://www.instagram.com/p/Dgncuy_Gl7_/",
+      "size_check": "ok, 4:5 at 1080x1350"
+    },
+    "facebook": {
+      "post_id": "1309086938964604_122119912317515385",
+      "permalink": "https://www.facebook.com/122106232635515385/posts/122119912317515385"
+    }
   }
 ]
