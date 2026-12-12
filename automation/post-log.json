@@ -1000,5 +1000,20 @@
       "post_id": "1361405257059028_122119062459514319",
       "permalink": "https://www.facebook.com/122105628045514319/posts/122119062459514319"
     }
+  },
+  {
+    "app": "Cents",
+    "post": "22-P12-autopilot-poster",
+    "posted_at": "2026-12-12T20:00:34+02:00",
+    "slot": "2026-12-12T20:00:00+02:00",
+    "instagram": {
+      "media_id": "18659293816044386",
+      "permalink": "https://www.instagram.com/p/Dg25d0EoMqt/",
+      "size_check": "ok, 4:5 at 1080x1350"
+    },
+    "facebook": {
+      "post_id": "1309086938964604_122121220485515385",
+      "permalink": "https://www.facebook.com/122106232635515385/posts/122121220485515385"
+    }
   }
 ]
