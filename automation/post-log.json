@@ -1045,5 +1045,20 @@
       "post_id": "1361405257059028_122119674765514319",
       "permalink": "https://www.facebook.com/122105628045514319/posts/122119674765514319"
     }
+  },
+  {
+    "app": "Cents",
+    "post": "23-I11-lock-screen-categories",
+    "posted_at": "2026-12-15T20:01:08+02:00",
+    "slot": "2026-12-15T20:00:00+02:00",
+    "instagram": {
+      "media_id": "18034335476877325",
+      "permalink": "https://www.instagram.com/p/Dg-n5uqCTRY/",
+      "size_check": "ok, 4:5 at 1080x1350"
+    },
+    "facebook": {
+      "post_id": "1309086938964604_122121852507515385",
+      "permalink": "https://www.facebook.com/122106232635515385/posts/122121852507515385"
+    }
   }
 ]
